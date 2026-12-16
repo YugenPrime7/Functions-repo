@@ -44,7 +44,7 @@ int main() {
   double F[100], G[100];
 
   cout << "Enter the elements of array F: ";
-  for (i = 0; i < ksize; i++) {
+  for (i = 0; i < ksize; ++i) {
     cin >> F[i];
 
     if (F[i] < -1000 || F[i] > 1000) {
@@ -54,7 +54,7 @@ int main() {
   }
 
   cout << "Enter the elements of array G: ";
-  for (int i = 0; i < nsize; i++) {
+  for (int i = 0; i < nsize; ++i) {
     cin >> G[i];
 
     if (G[i] < -1000 || G[i] > 1000) {
