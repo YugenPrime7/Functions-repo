@@ -54,7 +54,7 @@ int main() {
   }
 
   cout << "Enter the elements of array G: ";
-  for (int i = 0; i < nsize; ++i) {
+  for (i = 0; i < nsize; ++i) {
     cin >> G[i];
 
     if (G[i] < -1000 || G[i] > 1000) {
